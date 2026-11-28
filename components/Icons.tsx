@@ -15,12 +15,12 @@ export function LogoMark({ className }: IconProps) {
     <svg viewBox="0 0 40 40" className={className} aria-hidden="true" focusable="false">
       <rect x="2" y="2" width="36" height="36" rx="12" fill="url(#tundalo-mark)" />
       <path d="M12 13.5h10.5M12 20h16M12 26.5h11" stroke="white" strokeWidth="3" strokeLinecap="round" opacity="0.95" />
-      <circle cx="28.5" cy="13.5" r="3.3" fill="#FBBF24" />
+      <circle cx="28.5" cy="13.5" r="3.3" fill="#00d8a0" />
       <defs>
         <linearGradient id="tundalo-mark" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-          <stop stopColor="#4F46E5" />
-          <stop offset="0.55" stopColor="#7C3AED" />
-          <stop offset="1" stopColor="#D946EF" />
+          <stop stopColor="#005890" />
+          <stop offset="0.55" stopColor="#008098" />
+          <stop offset="1" stopColor="#00d0a0" />
         </linearGradient>
       </defs>
     </svg>
@@ -141,6 +141,15 @@ export function PhoneIcon({ className }: IconProps) {
     <svg viewBox="0 0 24 24" className={className} {...base}>
       <rect x="7" y="2.5" width="10" height="19" rx="2.6" />
       <path d="M10.5 5.2h3" />
+    </svg>
+  );
+}
+
+export function DesktopIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} {...base}>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M9 20h6M12 16v4" />
     </svg>
   );
 }

@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         {
           heading: 'Records in the app',
           paragraphs: [
-            'Customer, product and sales records are created and stored on your Android device. Tundalo does not send your business records to a server.',
+            'Customer, product and sales records are created and stored on the device running Tundalo — your Android phone or Windows PC. Tundalo does not send your business records to a server.',
             'You control the device that holds these records. Use Android settings to back up, export or remove app data as needed.',
           ],
           bullets: [
@@ -52,7 +52,7 @@ export default function PrivacyPage() {
         {
           heading: 'Your choices',
           paragraphs: [
-            'You can clear the website theme preference by clearing site data for this page in your browser. You can remove app records by clearing Tundalo’s app data or uninstalling the app from your Android device.',
+            'The website is dark-only and stores no preference. You can remove app records by clearing Tundalo’s app data or uninstalling the app from your Android device, or by deleting the local Windows AppData folder for the portable build.',
           ],
         },
         {

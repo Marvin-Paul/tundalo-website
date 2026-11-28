@@ -1,6 +1,6 @@
 import { BoxIcon, BranchIcon, ChartIcon, MailIcon, OfflineIcon, PaletteIcon, ReceiptIcon } from './Icons';
 import { Reveal } from './Reveal';
-import { themes } from '@/data/site';
+import { appThemes } from '@/data/site';
 
 const features = [
   {
@@ -40,7 +40,8 @@ export function Features() {
             The essentials, done properly.
           </h2>
           <p className="section-lead">
-            No account to keep online, no complicated setup. Just the tools a shop owner reaches for every day.
+            The same tools on your Android phone and your Windows PC: no account to keep online, no complicated setup.
+            Just what a shop owner reaches for every day.
           </p>
         </Reveal>
 
@@ -70,7 +71,7 @@ export function Features() {
                 Indigo, Ocean, Forest, Sunset and Midnight. Change theme in Settings and it applies instantly.
               </p>
               <div className="mt-3 flex flex-wrap gap-1.5">
-                {themes.map((theme) => (
+                {appThemes.map((theme) => (
                   <span
                     key={theme.id}
                     className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] bg-[var(--surface)] px-2.5 py-1 text-[0.7rem] font-bold"
@@ -88,21 +89,21 @@ export function Features() {
           </Reveal>
 
           <Reveal delay={300}>
-            <article className="relative flex h-full flex-col overflow-hidden rounded-[1.25rem] bg-[#101a2f] p-4 text-slate-100 shadow-soft sm:p-5">
+            <article className="relative flex h-full flex-col overflow-hidden rounded-[1.25rem] bg-[#003d39] p-4 text-slate-100 shadow-soft sm:p-5">
               <div
                 className="pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full opacity-60 blur-2xl"
                 aria-hidden="true"
-                style={{ background: 'radial-gradient(circle, rgba(79,70,229,.55), transparent 70%)' }}
+                style={{ background: 'radial-gradient(circle, rgba(0,208,160,.55), transparent 70%)' }}
               />
               <div className="relative">
-                <span className="grid h-9 w-9 place-items-center rounded-xl bg-white/10 text-cyan-300">
+                <span className="grid h-9 w-9 place-items-center rounded-xl bg-white/10 text-[#00d8a0]">
                   <OfflineIcon className="h-5 w-5" />
                 </span>
                 <h3 className="mt-3 text-[0.95rem] font-semibold tracking-tight">Offline-first</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-slate-300">
-                  Your records stay on your device, ready when you are. No connection needed at the counter.
+                  Your records stay on your Android phone or Windows PC, ready when you are. No connection needed at the counter.
                 </p>
-                <p className="mt-3 inline-flex rounded-full border border-white/15 px-2.5 py-1 text-[0.7rem] font-bold tracking-wide text-cyan-200">
+                <p className="mt-3 inline-flex rounded-full border border-white/15 px-2.5 py-1 text-[0.7rem] font-bold tracking-wide text-[#00c0a0]">
                   Data stays on this device
                 </p>
               </div>

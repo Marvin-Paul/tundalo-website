@@ -1,5 +1,3 @@
-import { LogoMark } from './Icons';
-
 const links = [
   { href: '#features', label: 'Features' },
   { href: '#pricing', label: 'Pricing' },
@@ -15,9 +13,8 @@ export function Footer() {
       <div className="shell py-9">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <a href="#top" className="inline-flex items-center gap-2.5 rounded-xl no-underline" aria-label="Tundalo home">
-              <LogoMark className="h-9 w-9" />
-              <span className="text-base font-bold tracking-[-0.02em]">Tundalo</span>
+            <a href="#top" className="inline-flex items-center rounded-xl no-underline" aria-label="Tundalo home">
+              <img src="/tundalo-logo.webp" alt="Tundalo" width={356} height={273} loading="lazy" className="brand-logo brand-logo-footer" />
             </a>
             <p className="mt-3 text-sm text-[var(--ink-soft)]">Built for small businesses in Uganda.</p>
             <p className="mt-1 text-xs font-semibold text-[var(--muted)]">Tundalo v1.4</p>
@@ -35,7 +32,7 @@ export function Footer() {
           </nav>
         </div>
         <p className="mt-8 border-t border-[var(--line)] pt-5 text-xs text-[var(--muted)]">
-          Records stay on your device.
+          Records stay on your Android phone or Windows PC.
         </p>
       </div>
     </footer>

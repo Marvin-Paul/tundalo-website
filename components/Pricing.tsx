@@ -1,4 +1,4 @@
-import { plans, downloadPath } from '@/data/site';
+import { plans } from '@/data/site';
 import { BoxIcon, BranchIcon, CheckIcon, DownloadIcon, ReceiptIcon, UserIcon } from './Icons';
 import { Reveal } from './Reveal';
 
@@ -15,7 +15,7 @@ export function Pricing() {
             Pick the space your business needs.
           </h2>
           <p className="section-lead">
-            Three clear plans with the limits shown up front. You can try each one in the app today.
+            Three clear plans with the limits shown up front. You can try each one in the app on Android or Windows today.
           </p>
         </Reveal>
 
@@ -114,7 +114,7 @@ export function Pricing() {
                   </div>
 
                   <div className="mt-auto px-5 pb-5">
-                    <a href={downloadPath} download className="btn btn-secondary w-full">
+                    <a href="#download" className="btn btn-secondary w-full">
                       <DownloadIcon className="h-4 w-4" />
                       Get the app
                     </a>

@@ -18,7 +18,7 @@ export default function TermsPage() {
         {
           heading: 'Using the app',
           paragraphs: [
-            'Tundalo is licensed for use on Android devices you control. You may use it to record and manage your own business information and to prepare receipts for your customers.',
+            'Tundalo is licensed for use on the Android phone or Windows PC you control. You may use it to record and manage your own business information and to prepare receipts for your customers.',
             'Keep your device secure and make sure the contact details you enter are accurate, especially the business email used on receipts.',
           ],
         },
@@ -42,8 +42,8 @@ export default function TermsPage() {
         {
           heading: 'Installation and updates',
           paragraphs: [
-            'The download on this site is a signed Android APK for Android 7.0 (API 24) and newer. Android may ask you to allow installation from unknown sources for this file.',
-            'Devices still on v1.2 should uninstall before installing v1.3 or newer. If you are already on v1.3, you can update normally.',
+            'The Android download on this site is a signed APK for Android 7.0 (API 24) and newer. Android may ask you to allow installation from unknown sources for this file. Devices still on v1.2 should uninstall before installing v1.3 or newer; if you are already on v1.3, you can update normally.',
+            'The Windows download is a self-contained portable ZIP for 64-bit Windows 10 version 19041 or newer, or Windows 11. Extract it and run Tundalo.exe from the folder. It needs no installer, Developer Mode or publisher certificate.',
           ],
         },
         {

@@ -3,19 +3,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://example.com</loc>
-    <lastmod>2026-11-27T15:30:04.411Z</lastmod>
+    <lastmod>2026-11-28T17:46:32.387Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://example.com/privacy</loc>
-    <lastmod>2026-11-27T15:30:04.411Z</lastmod>
+    <lastmod>2026-11-28T17:46:32.387Z</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://example.com/terms</loc>
-    <lastmod>2026-11-27T15:30:04.411Z</lastmod>
+    <lastmod>2026-11-28T17:46:32.387Z</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

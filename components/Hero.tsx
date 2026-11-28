@@ -1,5 +1,6 @@
 import { ArrowRightIcon, DownloadIcon } from './Icons';
 import { Counter } from './Counter';
+import { HeroPhone } from './HeroPhone';
 import { downloadPath } from '@/data/site';
 
 export function Hero() {
@@ -12,25 +13,28 @@ export function Hero() {
           <h1 className="hero-rise mt-5 text-[clamp(1.9rem,3.4vw,2.6rem)] font-bold leading-[1.2] tracking-[-0.025em]" style={{ animationDelay: '80ms' }}>
             Run your shop with <span className="gradient-text">confidence.</span>
             <span className="mt-1.5 block text-[0.76em] font-medium leading-[1.35] tracking-normal text-[var(--ink-soft)]">
-              Sales, records and receipts in one beautiful offline app.
+              Sales, records and receipts in one beautiful offline app for Android and Windows.
             </span>
           </h1>
           <p className="hero-rise mt-5 max-w-xl text-[0.95rem] leading-relaxed text-[var(--ink-soft)]" style={{ animationDelay: '160ms' }}>
-            Tundalo keeps your customers, products and sales records on your device. Create records without internet,
-            see what is outstanding, send a PDF receipt from your phone by email or WhatsApp, and choose from five
-            polished themes. Plans are shown in UGX.
+            Tundalo keeps your customers, products and sales records on your device — your Android phone or your Windows
+            PC. Create records without internet, see what is outstanding, send a PDF receipt by email or WhatsApp, and
+            choose from five polished themes. Plans are shown in UGX.
           </p>
 
           <div className="hero-rise mt-8 flex flex-wrap gap-3" style={{ animationDelay: '240ms' }}>
             <a className="btn btn-primary w-full sm:w-auto" href={downloadPath} download>
               <DownloadIcon className="h-5 w-5" />
-              Download v1.4 APK
+              Download for Android
             </a>
             <a className="btn btn-secondary w-full sm:w-auto" href="#screenshots">
               See the screenshots
               <ArrowRightIcon className="h-4 w-4" />
             </a>
           </div>
+          <p className="hero-rise mt-3 text-xs text-[var(--muted)]" style={{ animationDelay: '280ms' }}>
+            Need the desktop version? <a href="#download" className="font-semibold text-[var(--accent)] no-underline hover:underline">Get Tundalo for Windows</a>.
+          </p>
 
           <dl className="hero-rise mt-8 flex flex-wrap gap-x-9 gap-y-4 border-t border-[var(--line)] pt-5" style={{ animationDelay: '320ms' }}>
             {[
@@ -49,36 +53,10 @@ export function Hero() {
           </dl>
         </div>
 
-        <div className="hero-rise relative mx-auto w-full max-w-[300px] sm:max-w-[330px] lg:max-w-[360px]" style={{ animationDelay: '400ms' }}>
-          <div className="phone-frame animate-floaty">
-            <img
-              src="/screens/07-dashboard-indigo.png"
-              alt="Tundalo dashboard with the Indigo theme and sample data, showing sales and stock cards."
-              width={1080}
-              height={2424}
-              loading="eager"
-              className="phone-screen"
-            />
-          </div>
-
-          <div className="stat-chip absolute -left-1 top-[14%] z-10 animate-floaty sm:-left-6" style={{ animationDelay: '0.9s' }}>
-            <span>TOTAL COLLECTED</span>
-            <span>UGX 1.6M</span>
-          </div>
-          <div className="stat-chip absolute -right-1 top-[44%] z-10 animate-floaty sm:-right-6" style={{ animationDelay: '1.7s' }}>
-            <span>OUTSTANDING</span>
-            <span>UGX 5.68M</span>
-          </div>
-          <div className="stat-chip absolute left-1 bottom-[10%] z-10 animate-floaty sm:-left-5" style={{ animationDelay: '2.4s' }}>
-            <span>PRODUCTS</span>
-            <span>14 / 500</span>
-          </div>
+        <div className="hero-rise" style={{ animationDelay: '400ms' }}>
+          <HeroPhone className="relative mx-auto w-full max-w-[300px] sm:max-w-[330px] lg:max-w-[360px]" />
         </div>
       </div>
-
-      <p className="shell mt-8 text-center text-xs text-[var(--muted)]">
-        Figures shown are from the optional sample data inside the app.
-      </p>
     </section>
   );
 }

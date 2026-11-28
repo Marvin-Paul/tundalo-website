@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { galleryGroups, screenshots, type GalleryGroup, type Screenshot } from '@/data/site';
+import { galleryGroups, screenThumbUrl, screenUrl, screenshots, type GalleryGroup, type Screenshot } from '@/data/site';
 import { ChevronIcon, CloseIcon } from './Icons';
 import { Reveal } from './Reveal';
 
@@ -31,10 +31,10 @@ function ScreenshotCard({
     >
       <span className="relative block aspect-[4/5] overflow-hidden rounded-xl bg-[var(--surface-2)]">
         <img
-          src={`/screens/${shot.file}`}
+          src={screenThumbUrl(shot.file)}
           alt={shot.alt}
-          width={1080}
-          height={2424}
+          width={400}
+          height={898}
           loading="lazy"
           decoding="async"
           className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
@@ -57,7 +57,7 @@ function MarqueeRow({
 }) {
   if (items.length === 0) return null;
 
-  const repeats = Math.max(2, Math.ceil(6 / items.length));
+  const repeats = Math.max(1, Math.ceil(8 / items.length));
   const group = Array.from({ length: repeats }, (_, repeat) =>
     items.map((item) => ({ ...item, repeat })),
   ).flat();
@@ -166,8 +166,8 @@ export function Gallery() {
             Look around Tundalo.
           </h2>
           <p className="section-lead">
-            Screenshots captured from the signed Android build. Two rows drift in opposite directions — hover to pause,
-            click to open, then use the arrow keys to browse.
+            Screenshots from the Android app; the Windows desktop version uses the same screens and themes. Two rows
+            drift in opposite directions — hover to pause, click to open, then use the arrow keys to browse.
           </p>
         </Reveal>
 
@@ -187,7 +187,7 @@ export function Gallery() {
 
       {selected && (
         <div
-          className="fixed inset-0 z-[80] flex items-center justify-center bg-[#070b14]/90 p-3 backdrop-blur-sm sm:p-6"
+          className="fixed inset-0 z-[80] flex items-center justify-center bg-[#00211f]/90 p-3 backdrop-blur-sm sm:p-6"
           onClick={(event) => {
             if (event.target === event.currentTarget) setLightboxIndex(null);
           }}
@@ -230,7 +230,7 @@ export function Gallery() {
               </button>
               <img
                 key={selected.file}
-                src={`/screens/${selected.file}`}
+                src={screenUrl(selected.file)}
                 alt={selected.alt}
                 width={1080}
                 height={2424}

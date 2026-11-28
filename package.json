@@ -7,7 +7,9 @@
     "dev": "next dev",
     "prebuild": "node scripts/generate-sitemap.js",
     "build": "next build",
-    "preview": "serve out"
+    "preview": "serve out",
+    "optimize:screens": "node scripts/convert-screens.js",
+    "optimize:desktop-screens": "node scripts/convert-desktop-screens.js"
   },
   "dependencies": {
     "next": "^14.2.15",
@@ -21,6 +23,7 @@
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "serve": "^14.2.4",
+    "sharp": "^0.35.5",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.7.3"
   }
